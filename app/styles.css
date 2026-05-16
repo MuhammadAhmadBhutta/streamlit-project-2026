@@ -1,0 +1,36 @@
+/* Dark cyberpunk theme */
+html, body, .stApp {
+  background: #0b0f13;
+  color: #e6faff;
+}
+.stButton>button {
+  background: linear-gradient(90deg,#00f5ff 0%,#ff2d95 100%) !important;
+  color: #000 !important;
+  border: none !important;
+}
+.stSidebar {
+  background: #071018 !important;
+  border-right: 1px solid rgba(255,45,149,0.08);
+}
+h1, h2, h3, .stMarkdown h1 {
+  color: #00f5ff;
+  text-shadow: 0 0 8px rgba(0,245,255,0.12);
+}
+/* Dark cyberpunk theme */
+html, body, .stApp {
+  background: #0b0f13;
+  color: #e6faff;
+}
+.stButton>button {
+  background: linear-gradient(90deg,#00f5ff 0%,#ff2d95 100%) !important;
+  color: #000 !important;
+  border: none !important;
+}
+.stSidebar {
+  background: #071018 !important;
+  border-right: 1px solid rgba(255,45,149,0.08);
+}
+h1, h2, h3, .stMarkdown h1 {
+  color: #00f5ff;
+  text-shadow: 0 0 8px rgba(0,245,255,0.12);
+}
